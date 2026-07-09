@@ -1,71 +1,149 @@
-# Otavio Abreu · `abreu0x`
+<!-- ─────────────────────────────  HEADER  ───────────────────────────── -->
+<div align="center">
 
-> Embedded developer · firmware C/ESP-IDF, daemons Python em prod, CV em câmeras IP, cybersec ética IoT 🛡️ Releases tagged, CI verde, SECURITY.md em todos.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Otavio%20Abreu&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=embedded%20developer%20%C2%B7%20firmware%20%E2%80%A2%20python%20%E2%80%A2%20iot%20security&descSize=17&descAlignY=60" alt="header"/>
 
-![Profile views](https://komarev.com/ghpvc/?username=abreu0x&style=flat-square&color=blue)
-![Focus](https://img.shields.io/badge/focus-embedded%20%2B%20iot%20security-red?style=flat-square)
-![Open to](https://img.shields.io/badge/open%20to-embedded%20roles-success?style=flat-square)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=700&color=38BDAE&center=true&vCenter=true&width=650&lines=Firmware+em+C+nativo+%28ESP-IDF+%2B+FreeRTOS%29;Daemons+Python+em+produ%C3%A7%C3%A3o;CV+em+c%C3%A2meras+IP+%28Hikvision+ISAPI%2C+RTSP%29;Cybersec+%C3%A9tica+aplicada+a+IoT)](https://github.com/abreu0x)
 
+![Focus](https://img.shields.io/badge/focus-embedded%20%2B%20iot%20security-2C5364?style=for-the-badge)
+![Open to](https://img.shields.io/badge/open%20to-embedded%20roles-38BDAE?style=for-the-badge)
+![Profile views](https://komarev.com/ghpvc/?username=abreu0x&style=for-the-badge&color=203a43&label=views)
+
+</div>
+
+<!-- ─────────────────────────────  POSICIONAMENTO  ───────────────────────────── -->
 ## 🎯 Posicionamento
 
-Embedded developer com experiência prévia em **produção** integrando câmeras IP com pipelines de IA, edge devices e arquiteturas distribuídas. Domino o stack do **firmware em C nativo** (ESP-IDF v6 + FreeRTOS 11.3 dual-core) ao **daemon Python pleno** (FastAPI 0.136 + SQLAlchemy 2.0 + Alembic).
+> Embedded developer com experiência prévia em **produção** integrando câmeras IP com
+> pipelines de IA, edge devices e arquiteturas distribuídas.
+>
+> Domino o stack de ponta a ponta — do **firmware em C nativo** (ESP-IDF v6 + FreeRTOS 11.3
+> dual-core, hardware timers, I2C 1 kHz) ao **daemon Python** (FastAPI 0.136 + SQLAlchemy 2.0
+> + Alembic + pytest 9).
+>
+> **Eixo diferenciador:** cybersec ética aplicada a IoT — honeypots de protocolo custom
+> (ONVIF/RTSP), hardening Linux (nftables + Suricata 8), fuzzing de firmware próprio.
+> Todo repo com `SECURITY.md`, lab isolado e escopo ético explícito.
 
-Eixo diferenciador: **cybersec ética aplicada a IoT** — honeypots de protocolo custom (ONVIF/RTSP), hardening Linux, fuzzing de firmware próprio. Todos os repos com `SECURITY.md` + lab isolado + escopo ético explícito.
-
+<!-- ─────────────────────────────  STACK  ───────────────────────────── -->
 ## 🛠️ Stack
 
-**Embedded / Firmware** · **Backend (Python pleno)** · **AI/CV & Câmeras IP** · **Networks & Messaging** · **Security** · **DevOps & Hardware**
+<table>
+<tr>
+<td valign="top" width="50%">
 
-![ESP-IDF v6](https://img.shields.io/badge/ESP--IDF-v6.0%2B-E7352C?style=flat-square&logo=espressif)
-![FreeRTOS 11.3](https://img.shields.io/badge/FreeRTOS-11.3%2B-008080?style=flat-square)
-![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python)
-![FastAPI](https://img.shields.io/badge/FastAPI-0.136-009688?style=flat-square&logo=fastapi)
-![OpenCV](https://img.shields.io/badge/OpenCV-4-5C3EE8?style=flat-square&logo=opencv)
-![Hikvision ISAPI](https://img.shields.io/badge/Hikvision-ISAPI-CC0000?style=flat-square)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-pika-FF6600?style=flat-square&logo=rabbitmq)
-![asyncio](https://img.shields.io/badge/asyncio-Python-3776AB?style=flat-square)
-![Suricata 8](https://img.shields.io/badge/Suricata-8.0-DA291C?style=flat-square)
-![nftables](https://img.shields.io/badge/nftables-firewall-EE0000?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=flat-square&logo=docker)
-![Raspberry Pi 5](https://img.shields.io/badge/Raspberry%20Pi-5-A22846?style=flat-square&logo=raspberrypi)
+### 🔌 Embedded / Firmware
+![ESP-IDF](https://img.shields.io/badge/ESP--IDF-v6.0-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![FreeRTOS](https://img.shields.io/badge/FreeRTOS-11.3-008080?style=flat-square)
+![C](https://img.shields.io/badge/C-nativo-00599C?style=flat-square&logo=c&logoColor=white)
+![I2C](https://img.shields.io/badge/I2C%20%2F%20UART-555?style=flat-square)
+![Unity](https://img.shields.io/badge/Unity%20%2F%20CMock-white?style=flat-square)
 
-> *Stack completa em cada repo pinned. Detalhes: C nativo, I2C/UART, ESP32-S3 · SQLAlchemy 2.0, Alembic, Pydantic 2, pytest 9, ruff, mypy strict · NumPy, Axis VAPIX, LiteRT · MQTT, WebSockets, RTSP, MediaMTX · mbedTLS, Cowrie · Systemd, Debian. Frontend (Vue 3 + TS + Pinia + Vite) para dashboards.*
+### 📷 AI/CV & Câmeras IP
+![OpenCV](https://img.shields.io/badge/OpenCV-4-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Hikvision](https://img.shields.io/badge/Hikvision-ISAPI-CC0000?style=flat-square)
+![RTSP](https://img.shields.io/badge/RTSP%20%2F%20ONVIF-333?style=flat-square)
 
+</td>
+<td valign="top" width="50%">
+
+### 🐍 Backend (Python)
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.136-009688?style=flat-square&logo=fastapi&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-2.0-D71F00?style=flat-square)
+![Pydantic](https://img.shields.io/badge/Pydantic-2-E92063?style=flat-square&logo=pydantic&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-9-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+
+### 🛡️ Security · Networks · DevOps
+![Suricata](https://img.shields.io/badge/Suricata-8.0-DA291C?style=flat-square)
+![nftables](https://img.shields.io/badge/nftables-EE0000?style=flat-square)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-pika-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-5-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
+
+</td>
+</tr>
+</table>
+
+<sub>Também: SQLAlchemy Core/Alembic · structlog · MQTT/WebSockets/MediaMTX · mbedTLS · Cowrie · Systemd/Debian · ruff/mypy strict · Vue 3 + TS para dashboards.</sub>
+
+<!-- ─────────────────────────────  PROJETOS  ───────────────────────────── -->
 ## 📌 Projetos em destaque
 
-| Repo | Stack | Highlight |
-|------|-------|-----------|
-| [`esp32-imu-bridge`](https://github.com/abreu0x/esp32-imu-bridge) | ESP-IDF v6 · FreeRTOS 11.3 · C nativo | IMU 1 kHz dual-core → WebSocket. Jitter sub-ms benchmarked. |
-| [`isapi-event-vision`](https://github.com/abreu0x/isapi-event-vision) | FastAPI 0.136 · OpenCV · Hikvision ISAPI | Pipeline de eventos de câmera IP com CV em host. |
-| [`rpi-onvif-honeypot`](https://github.com/abreu0x/rpi-onvif-honeypot) | RPi 5 · Cowrie · ONVIF custom · Suricata 8 | Honeypot de protocolo de câmera com dado real coletado. |
+<table>
+<tr>
+<td valign="top" width="50%">
 
-Veja a aba **Pinned** acima para todos os 5 — incluindo `rabbitmq-event-router` (FastAPI + pika + SQLAlchemy + Systemd) e `isapi-cli` (CLI Python tipada para Hikvision ISAPI).
+#### ⚡ [esp32-imu-bridge](https://github.com/abreu0x/esp32-imu-bridge)
+`ESP-IDF v6 · FreeRTOS · C nativo`
+Aquisição IMU 1 kHz dual-core → streaming WebSocket. HAL opaco, jitter benchmarked (medido, não prometido).
 
-## 📊 GitHub stats
+</td>
+<td valign="top" width="50%">
 
-![Otavio's GitHub stats](https://github-readme-stats.vercel.app/api?username=abreu0x&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=abreu0x&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=abreu0x&theme=tokyonight&hide_border=true)
+#### 📷 [isapi-event-vision](https://github.com/abreu0x/isapi-event-vision)
+`FastAPI · OpenCV · Hikvision ISAPI`
+Consome alarm stream ISAPI, processa snapshots com CV e classifica via pipeline configurável.
 
-## 📚 Atualmente estudando
+</td>
+</tr>
+<tr>
+<td valign="top" width="50%">
 
-- **Zephyr RTOS** — comparação com FreeRTOS em workloads de sensor fusion
-- **Rust embedded (embassy)** — substituição parcial de C em camadas de protocolo
-- **Secure boot em ESP32-S3** — flash encryption + signed bootloader
+#### 🛡️ [rpi-onvif-honeypot](https://github.com/abreu0x/rpi-onvif-honeypot)
+`RPi 5 · ONVIF custom · Cowrie · Suricata 8`
+Honeypot de protocolo de câmera com emulador ONVIF do zero. Dado real, ética explícita.
 
-## 🗺️ Roadmap (pós-90 dias)
+</td>
+<td valign="top" width="50%">
 
-- **`rpi-vaultwarden-hardened`** — gerenciador de senhas self-hosted em RPi 5 com hardening completo (Wireguard, fail2ban, backups criptografados). Dogfooding extremo.
-- Contribuições upstream em projetos de honeypot e protocolo de câmera IP.
-- Implementação Rust embedded de subset do firmware do `esp32-imu-bridge` (comparação C↔Rust).
+#### 🔀 [rabbitmq-event-router](https://github.com/abreu0x/rabbitmq-event-router)
+`Python · pika · SQLAlchemy 2.0 · Systemd`
+Roteia eventos RabbitMQ pra webhooks com regras em DB. DLX + retry + property tests.
 
+</td>
+</tr>
+<tr>
+<td valign="top" colspan="2">
+
+#### 🧰 [isapi-cli](https://github.com/abreu0x/isapi-cli) &nbsp;·&nbsp; `typer · Pydantic 2 · httpx Digest · PyPI`
+CLI tipada pra Hikvision ISAPI — `snapshot`, `events`, `ptz`, `zoom`. Distribuída via PyPI.
+
+</td>
+</tr>
+</table>
+
+<!-- ─────────────────────────────  ESTUDANDO / ROADMAP  ───────────────────────────── -->
+## 📚 Estudando · 🗺️ Roadmap
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
+**Atualmente estudando**
+- **Zephyr RTOS** — vs FreeRTOS em sensor fusion
+- **Rust embedded (embassy)** — protocolo em Rust
+- **Secure boot ESP32-S3** — flash encryption + signed bootloader
+
+</td>
+<td valign="top" width="50%">
+
+**Roadmap (próximo)**
+- `rpi-vaultwarden-hardened` — password manager self-hosted com hardening completo
+- Contribuições upstream em honeypot / protocolo de câmera IP
+- Subset do `esp32-imu-bridge` em Rust (comparação C↔Rust)
+
+</td>
+</tr>
+</table>
+
+<!-- ─────────────────────────────  CONTATO  ───────────────────────────── -->
 ## 📫 Contato
 
-- GitHub: você está aqui
-- Email: `abreu0x.dev [at] gmail.com`
-- Issues nos repos são bem-vindas
+[![GitHub](https://img.shields.io/badge/GitHub-abreu0x-181717?style=flat-square&logo=github)](https://github.com/abreu0x)
+![Email](https://img.shields.io/badge/email-abreu0x.dev%20%5Bat%5D%20gmail.com-38BDAE?style=flat-square&logo=gmail&logoColor=white)
 
----
+<sub>🛡️ Todos os repos com SECURITY.md, lab isolado e escopo ético explícito · 📜 Conventional Commits estendido pra embarcados: <code>feat · fix · hw · fw · sec · perf · docs · test · ci</code></sub>
 
-<sub>🛡️ Todos os repos com SECURITY.md, lab isolado, escopo ético explícito.</sub>
-<sub>📜 Conventional Commits estendido pra embarcados: `feat`, `fix`, `hw`, `fw`, `sec`, `perf`, `docs`, `test`, `ci`.</sub>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=90&section=footer" alt="footer"/>

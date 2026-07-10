@@ -136,7 +136,7 @@ CLI tipada para câmeras Hikvision — `snapshot`, `events`, `ptz`, `zoom` via h
 </tr>
 </table>
 
-<div align="right"><sub>⭐ Todos os 5 fixados acima na aba <b>Pinned</b></sub></div>
+<div align="right"><sub>⭐ Os 4 projetos com código estão fixados na aba <b>Pinned</b> · honeypot 🚧 em construção</sub></div>
 
 <!-- ─────────────────────────────  ESTUDANDO / PRÓXIMOS PASSOS  ───────────────────────────── -->
 ## 📚 Estudando &nbsp;·&nbsp; 🗺️ Próximos passos

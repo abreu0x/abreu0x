@@ -145,8 +145,8 @@ CLI tipada para câmeras Hikvision — `snapshot`, `events`, `ptz`, `zoom` via h
 <tr>
 <td valign="top" width="50%">
 
-**Estudando agora**
-- **Zephyr RTOS** — comparado ao FreeRTOS em sensor fusion
+**Interesses de estudo**
+- **Zephyr RTOS** — comparar ao FreeRTOS em sensor fusion
 - **Rust embarcado (embassy)** — camadas de protocolo em Rust
 - **Secure boot no ESP32-S3** — flash encryption + bootloader assinado
 

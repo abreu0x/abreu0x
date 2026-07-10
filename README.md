@@ -9,11 +9,11 @@
 ![Aberto a vagas](https://img.shields.io/badge/aberto%20a%20vagas-embedded-38BDAE?style=for-the-badge)
 ![Visitas](https://komarev.com/ghpvc/?username=abreu0x&style=for-the-badge&color=203a43&label=visitas)
 
-<!-- padrão de qualidade — diferencial honesto, mesmo em repo pequeno -->
+<!-- padrão de qualidade — só o que roda de fato no CI -->
 ![ruff](https://img.shields.io/badge/ruff-0-38BDAE?style=flat-square)
 ![mypy](https://img.shields.io/badge/mypy-strict-2C5364?style=flat-square)
 ![cobertura](https://img.shields.io/badge/cobertura-%E2%89%A580%25-2C5364?style=flat-square)
-![Bandit](https://img.shields.io/badge/Bandit-clean-2C5364?style=flat-square)
+![Conventional Commits](https://img.shields.io/badge/Conventional%20Commits-2C5364?style=flat-square)
 ![SECURITY.md](https://img.shields.io/badge/SECURITY.md-em%20todos-2C5364?style=flat-square)
 ![CI](https://img.shields.io/badge/CI-verde-38BDAE?style=flat-square)
 
@@ -29,8 +29,9 @@
 > dual-core, hardware timers, I2C a 1 kHz) ao **daemon Python** (FastAPI + SQLAlchemy 2.0 +
 > Alembic + pytest).
 >
-> **Eixo diferenciador:** segurança ética aplicada a IoT — honeypots de protocolo custom
-> (ONVIF/RTSP), hardening de Linux (nftables + Suricata 8) e fuzzing de firmware próprio.
+> **Eixo em construção:** segurança ética aplicada a IoT — fuzzing de parsers de protocolo
+> (atheris/libFuzzer, já rodando em nightly) e um honeypot de câmera IP ONVIF em desenvolvimento
+> (emulador próprio + Cowrie + Suricata/nftables).
 
 <!-- ─────────────────────────────  ENGENHARIA  ───────────────────────────── -->
 ## ⚙️ Como eu construo
@@ -41,8 +42,8 @@ Cada repositório passa pelo **mesmo portão de qualidade** — não é enfeite,
 |---|---|
 | 🧹 **Estilo & tipos** | `ruff` sem violação · `mypy --strict` sem erro |
 | 🧪 **Testes** | cobertura **≥ 80%** · property-based (hypothesis) · fuzzing (atheris/libFuzzer) |
-| 🛡️ **Segurança** | `Bandit` + `Semgrep` + `pip-audit` + `CodeQL` · `SECURITY.md` em todo repo |
-| 🚦 **Entrega** | releases com tag · CI verde obrigatório · Conventional Commits |
+| 🛡️ **Segurança** | `SECURITY.md` + escopo ético declarado em todo repo · SAST (Bandit/CodeQL) no roadmap |
+| 🚦 **Entrega** | CI verde obrigatório · Conventional Commits · releases taggeadas |
 
 <sub>Rigor de teste é raro em firmware — é aqui que meu trabalho se separa do resto.</sub>
 
@@ -98,23 +99,23 @@ Cada repositório passa pelo **mesmo portão de qualidade** — não é enfeite,
 
 #### ⚡ [esp32-imu-bridge](https://github.com/abreu0x/esp32-imu-bridge)
 `ESP-IDF v6 · FreeRTOS · C nativo`
-Aquisição inercial a 1 kHz em core dedicado → streaming WebSocket. HAL opaco, jitter medido em osciloscópio (número real, não prometido).
+Conversão inercial + HAL isolado, testados no host (Unity, CI ESP-IDF v6). 🚧 Aquisição a 1 kHz em core dedicado e medição de jitter entram com o hardware (ESP32-S3 + MPU6050).
 
 </td>
 <td valign="top" width="50%">
 
 #### 📷 [isapi-event-vision](https://github.com/abreu0x/isapi-event-vision)
-`FastAPI · OpenCV · Hikvision ISAPI`
-Consome o alarm stream ISAPI, processa snapshots com visão computacional e classifica por pipeline configurável — testável sem câmera real.
+`Python · httpx Digest · Hikvision ISAPI · atheris`
+Parser multipart/XML do alarm stream ISAPI + client httpx Digest (streaming incremental), com fuzzing atheris em nightly. 🚧 Classificação por visão computacional (OpenCV) entra com câmera real.
 
 </td>
 </tr>
 <tr>
 <td valign="top" width="50%">
 
-#### 🛡️ [rpi-onvif-honeypot](https://github.com/abreu0x/rpi-onvif-honeypot)
+#### 🛡️ [rpi-onvif-honeypot](https://github.com/abreu0x/rpi-onvif-honeypot) &nbsp;`🚧 em construção`
 `RPi 5 · ONVIF custom · Cowrie · Suricata 8`
-Honeypot de câmera com emulador de protocolo ONVIF escrito do zero. Coleta dado real, com anonimização e ética explícitas.
+Honeypot de câmera IP com emulador ONVIF próprio — projeto do eixo de segurança. Precisa de RPi físico; anonimização e escopo ético definidos no design.
 
 </td>
 <td valign="top" width="50%">
@@ -128,8 +129,8 @@ Roteia eventos RabbitMQ para webhooks com regras em banco. DLX + retry exponenci
 <tr>
 <td valign="top" colspan="2" align="center">
 
-#### 🧰 [isapi-cli](https://github.com/abreu0x/isapi-cli) &nbsp;·&nbsp; `typer · Pydantic 2 · httpx Digest · PyPI`
-CLI tipada para câmeras Hikvision — `snapshot`, `events`, `ptz`, `zoom`. Publicada no PyPI.
+#### 🧰 [isapi-cli](https://github.com/abreu0x/isapi-cli) &nbsp;·&nbsp; `typer · httpx Digest · respx · cov 99%`
+CLI tipada para câmeras Hikvision — `snapshot`, `events`, `ptz`, `zoom` via httpx Digest, testada com respx (sem câmera). 🚧 Publicação no PyPI pronta (trusted publishing OIDC).
 
 </td>
 </tr>

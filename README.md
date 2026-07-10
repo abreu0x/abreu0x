@@ -13,7 +13,8 @@
 ![ruff](https://img.shields.io/badge/ruff-0-38BDAE?style=flat-square)
 ![mypy](https://img.shields.io/badge/mypy-strict-2C5364?style=flat-square)
 ![cobertura](https://img.shields.io/badge/cobertura-%E2%89%A580%25-2C5364?style=flat-square)
-![Conventional Commits](https://img.shields.io/badge/Conventional%20Commits-2C5364?style=flat-square)
+![Bandit](https://img.shields.io/badge/Bandit-clean-2C5364?style=flat-square)
+![CodeQL](https://img.shields.io/badge/CodeQL-security--extended-2C5364?style=flat-square)
 ![SECURITY.md](https://img.shields.io/badge/SECURITY.md-em%20todos-2C5364?style=flat-square)
 ![CI](https://img.shields.io/badge/CI-verde-38BDAE?style=flat-square)
 
@@ -42,7 +43,7 @@ Cada repositório passa pelo **mesmo portão de qualidade** — não é enfeite,
 |---|---|
 | 🧹 **Estilo & tipos** | `ruff` sem violação · `mypy --strict` sem erro |
 | 🧪 **Testes** | cobertura **≥ 80%** · property-based (hypothesis) · fuzzing (atheris/libFuzzer) |
-| 🛡️ **Segurança** | `SECURITY.md` + escopo ético declarado em todo repo · SAST (Bandit/CodeQL) no roadmap |
+| 🛡️ **Segurança** | `Bandit` + `CodeQL` (security-extended) em CI nos repos Python · `SECURITY.md` + escopo ético em todo repo |
 | 🚦 **Entrega** | CI verde obrigatório · Conventional Commits · releases taggeadas |
 
 <sub>Rigor de teste é raro em firmware — é aqui que meu trabalho se separa do resto.</sub>
